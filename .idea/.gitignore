@@ -3,3 +3,13 @@
 /workspace.xml
 # Editor-based HTTP Client requests
 /httpRequests/
+# Maven
+/target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Base de datos local
+notasdb.mv.db
+notasdb.trace.db
