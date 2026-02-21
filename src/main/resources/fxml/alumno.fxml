@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<!-- Ventana del alumno. Muestra únicamente los módulos y las notas correspondientes al alumno que ha iniciado sesión. -->
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.sara.ui.AlumnoController">
+
+    <!-- Zona superior: título con el nombre del alumno -->
+    <top>
+        <Label fx:id="lblTitulo"
+               text="Notas del alumno"
+               style="-fx-font-size:18px; -fx-padding:10;"/>
+    </top>
+
+    <!-- Zona central: tabla con los módulos y sus notas -->
+    <center>
+        <TableView fx:id="tablaNotas">
+            <columns>
+                <TableColumn fx:id="colModulo" text="Módulo" prefWidth="250"/>
+                <TableColumn fx:id="colNota" text="Nota" prefWidth="100"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <!-- Zona inferior: botón para volver al login -->
+    <bottom>
+        <HBox alignment="CENTER_RIGHT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <Button text="Volver" onAction="#handleVolver"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
